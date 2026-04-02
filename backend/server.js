@@ -14,6 +14,12 @@ app.use('/api', apiRoutes);
 // Serve static files from the frontend directory
 app.use(express.static(path.join(__dirname, '../frontend')));
 
+// Add a route for the root path
+app.get('/', (req, res) => {
+  console.log('Request to / received');
+  res.sendFile(path.join(__dirname, '../frontend/index.html'));
+});
+
 app.listen(port, () => {
   console.log(`Server listening at http://localhost:${port}`);
 });
