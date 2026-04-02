@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estimate | Thinking Of Moooving?</title>
+    <meta
+        name="description"
+        content="Build a quick moving estimate range using home size, distance, packing support, and storage needs."
+    >
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="../index.html" aria-label="Thinking Of Moooving home">
+                <span class="brand-mark">TM</span>
+                <span class="brand-text">Thinking Of Moooving?</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span class="sr-only">Toggle navigation</span>
+            </button>
+            <nav class="site-nav" id="site-nav">
+                <a href="services.html">Services</a>
+                <a href="process.html">Process</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a class="nav-cta nav-current" href="quote.html">Get Estimate</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="page-intro reveal">
+                <p class="eyebrow">Estimate</p>
+                <h1>Build a quick planning range.</h1>
+                <p class="hero-text">This lightweight frontend calculator gives visitors a rough budget range before backend quoting is connected.</p>
+            </section>
+
+            <section class="section">
+                <div class="quote-layout">
+                    <form class="quote-form reveal" id="estimate-form">
+                        <label>
+                            Home size
+                            <select name="homeSize">
+                                <option value="1">Studio / 1 bedroom</option>
+                                <option value="2">2 bedrooms</option>
+                                <option value="3">3 bedrooms</option>
+                                <option value="4">4+ bedrooms</option>
+                            </select>
+                        </label>
+                        <label>
+                            Distance
+                            <select name="distance">
+                                <option value="local">Under 25 miles</option>
+                                <option value="regional">25 to 150 miles</option>
+                                <option value="long">150+ miles</option>
+                            </select>
+                        </label>
+                        <label>
+                            Packing support
+                            <select name="packing">
+                                <option value="none">No packing help</option>
+                                <option value="partial">Kitchen + fragile items</option>
+                                <option value="full">Full packing service</option>
+                            </select>
+                        </label>
+                        <label>
+                            Storage needed?
+                            <select name="storage">
+                                <option value="0">No storage</option>
+                                <option value="1">Short-term storage</option>
+                                <option value="2">Longer than 30 days</option>
+                            </select>
+                        </label>
+                        <button class="button button-primary" type="submit">Calculate Range</button>
+                    </form>
+
+                    <aside class="estimate-panel reveal reveal-delay" aria-live="polite">
+                        <p class="estimate-label">Estimated planning range</p>
+                        <h3 id="estimate-output">$640 to $940</h3>
+                        <p id="estimate-note">A compact local move with no added storage or packing support.</p>
+                        <ul>
+                            <li>Includes labor and transport assumptions</li>
+                            <li>Excludes specialty items and access constraints</li>
+                            <li>Final pricing can tighten once backend quote logic exists</li>
+                        </ul>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>© <span id="year"></span> Thinking Of Moooving? Built for a calmer move.</p>
+        </footer>
+    </div>
+
+    <script type="module" src="../assets/js/main.js"></script>
+</body>
+</html>
